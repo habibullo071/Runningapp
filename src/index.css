@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #0d1117;
+}
+
+/* Leaflet oq chiziqlarini yo'qotish */
+.leaflet-tile {
+  border: none !important;
+  outline: none !important;
+}
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: #0d1117 !important;
+}

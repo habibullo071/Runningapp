@@ -1,0 +1,6 @@
+{
+  "appId": "com.runclub.app",
+  "appName": "RunClub",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
